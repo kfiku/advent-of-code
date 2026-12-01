@@ -1,5 +1,6 @@
 import { multiply } from '../../2023/utils/utils'
 import { byLine } from '../../utils/files'
+import { sum } from '../../utils/numbers'
 import { type Answers, InputType, run } from '../../utils/run'
 
 const answers: Answers = {
@@ -12,15 +13,13 @@ const answers: Answers = {
 run(runFirstPart, runSecondPart, answers)
 
 function runFirstPart(input: string, type: InputType) {
-  const map = byLine(input)
-    .map(Number)
-    .reduce(
-      (acc, curr) => ({
-        ...acc,
-        [curr]: (acc[curr] ?? 0) + 1,
-      }),
-      {} as Record<number, number>,
-    )
+  const lines = byLine(input)
+
+  const map: Record<string, number> = {}
+  for (const id of lines) {
+    const curr = map[id] ?? 0
+    map[id] = curr + 1
+  }
 
   const [[a], [b], [c]] = Object.entries(map).sort(([_a, a], [_b, b]) => b - a)
 
@@ -28,15 +27,13 @@ function runFirstPart(input: string, type: InputType) {
 }
 
 function runSecondPart(input: string, type: InputType) {
-  const map = byLine(input)
-    .map(Number)
-    .reduce(
-      (acc, curr) => ({
-        ...acc,
-        [curr]: (acc[curr] ?? 0) + 1,
-      }),
-      {} as Record<number, number>,
-    )
+  const lines = byLine(input)
+
+  const map: Record<string, number> = {}
+  for (const id of lines) {
+    const curr = map[id] ?? 0
+    map[id] = curr + 1
+  }
 
   const [[a], [b], [c]] = Object.entries(map).sort(([_a, a], [_b, b]) => a - b)
 
