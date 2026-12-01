@@ -1,5 +1,5 @@
-import { printResults, sum } from '../utils/utils.ts'
 import { file, part, readFileLineByLine } from '../utils/bunUtils.ts'
+import { printResults, sum } from '../utils/utils.ts'
 
 async function run() {
   console.clear()

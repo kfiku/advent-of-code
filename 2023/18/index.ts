@@ -1,5 +1,5 @@
-import { hexToDec, printResults, sum } from '../utils/utils.ts'
 import { file, part, readFileLineByLine } from '../utils/bunUtils.ts'
+import { hexToDec, printResults, sum } from '../utils/utils.ts'
 
 async function run() {
   if (part === 1) {

@@ -1,5 +1,5 @@
-import { printResults } from '../utils/utils.ts'
 import { readFileLineByLine } from '../utils/denoUtils.ts'
+import { printResults } from '../utils/utils.ts'
 
 const numbers: number[] = []
 const part = +Deno.args[0] || 1

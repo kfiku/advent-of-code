@@ -1,8 +1,8 @@
+import { clone } from '../../utils/clone'
 import { byLineAndLetter } from '../../utils/files'
 import { directionsMap, getElementPosition, Matrix, Pos, printMatrix } from '../../utils/matrix/matrix'
 import { sum } from '../../utils/numbers'
 import { type Answers, InputType, run } from '../../utils/run'
-import { clone } from '../../utils/clone'
 
 const answers: Answers = {
   test1: 10092,

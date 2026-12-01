@@ -1,6 +1,6 @@
-import { printResults } from '../utils/utils.ts'
 import { file, part, readFileLineByLine } from '../utils/bunUtils.ts'
 import { runInWorker } from '../utils/runInWorker.ts'
+import { printResults } from '../utils/utils.ts'
 
 async function run() {
   if (part === 1) {

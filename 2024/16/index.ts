@@ -1,11 +1,11 @@
 import { byLine, byLineAndLetter } from '../../utils/files'
 import {
-  getElementPosition,
-  Pos,
   directionsMap,
   directionsRotationMap,
   getDirectionSymbol,
+  getElementPosition,
   Matrix,
+  Pos,
 } from '../../utils/matrix/matrix'
 import { sum } from '../../utils/numbers'
 import { type Answers, run } from '../../utils/run'

@@ -1,7 +1,7 @@
 import { byLineAndLetter } from '../../utils/files'
+import { directions, getElementPosition, Matrix, Pos, posKey } from '../../utils/matrix/matrix'
 import { sum } from '../../utils/numbers'
 import { type Answers, run } from '../../utils/run'
-import { Pos, Matrix, posKey, directions, getElementPosition } from '../../utils/matrix/matrix'
 
 const answers: Answers = {
   test1: 41,
