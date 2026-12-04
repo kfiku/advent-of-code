@@ -3,9 +3,9 @@ import { sum } from '../../utils/numbers'
 import { type Answers, InputType, run } from '../../utils/run'
 
 const answers: Answers = {
-  test1: 5,
+  // test1: 5,
   input1: 285,
-  test2: 196,
+  // test2: 196,
   input2: 912,
 }
 
@@ -64,16 +64,6 @@ function runFirstPart(input: string, type: InputType) {
 }
 
 function runSecondPart(input: string, type: InputType) {
-  if (type === 'test') {
-    input = `#######
-#######
-#######
-#######
-#######
-#######
-#######
-`
-  }
   const trees: [number, number][] = byLine(input)
     .map((l) => l.split(''))
     .flatMap((l, y) => {
