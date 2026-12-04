@@ -1,7 +1,13 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, globSync } from 'node:fs'
 
 export function readFile(filePath: string) {
   return readFileSync(filePath).toString()
+}
+
+export function glob(dirPath: string, pattern: string) {
+  return globSync(globSync(pattern, {
+    cwd: dirPath,
+  }))
 }
 
 export function byLine(input: string) {
