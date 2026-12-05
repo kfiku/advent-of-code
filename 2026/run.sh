@@ -12,6 +12,6 @@ fi
 cd "$day"
 
 
-code ./index.ts ./test.txt ./input.txt
+code ./index.ts ./test1_1.txt ./test2_1.txt ./input.txt
 
 bun --watch index.ts
